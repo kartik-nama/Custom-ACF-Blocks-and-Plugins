@@ -1,0 +1,158 @@
+.bs_results_item {
+  margin-top: 16px;
+  border: #000;
+  text-align: center;
+  background: #FFF;
+  position: relative;
+  box-sizing: border-box;
+  border-radius: 13px;
+  padding: 20px;
+
+  box-shadow: 0 8px 24px rgba(0,0,0,.1);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 20px;
+  border-color: transparent;
+  padding: 42px 40px;
+  margin-bottom: 64px;
+
+  &:first-child {
+    border-color: #f2cc39;
+  }
+
+  .bs_result_logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    img {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  .bs_result_product_name {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    color: #111;
+    margin: 0 0 12px;
+
+    border-bottom: 1px solid #ccc;
+    text-align: left;
+  }
+
+  .bs_compare_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    label { pointer: cursor; }
+    input { display: none; }
+
+    span {
+      position: relative;
+      font-size: 16px;
+      padding-left: 33px;
+      font-family: "Open Sans",sans-serif;
+
+      &:before {
+        content: '';
+        width: 20px;
+        height: 20px;
+        position: absolute;
+        top: 0;
+        left: 0;
+        border: 1px solid #2184b9;
+        border-radius: 2px;
+      }
+
+      &:after {
+        content: '\2714';
+        position: absolute;
+        top: -2px;
+        left: 4px;
+        color: #0c2357;
+        display: none;
+      }
+    }
+
+    input:checked + span:after {
+      display: block;
+    }
+  }
+
+  .bs_result_data  {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    .bs_data_block-wr {
+      margin: auto 0;
+      align-self: flex-start;
+    }
+    
+    .green-notice-list {
+      text-align: left;
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+      
+      li {
+        position: relative;
+        padding-left: 24px;
+        margin-bottom: 3px;
+      }
+
+      img {
+        position: absolute;
+        top: 4px;
+        left: 0;
+      }
+    } 
+  }
+
+  .bs_result_action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .bs__discount-wrapper {
+    margin-top: 20px;
+    
+    .bs__result_discount_banner {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      background-color: rgba(15, 138, 86, 0.1);
+      border-radius: 8px;
+
+      p {
+        margin: auto;
+        font-size: 14px;
+        padding: 4px;
+      }
+    }
+  }
+
+  .bs__more_info_wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .bs__more_info_btn {
+      margin-top: auto;
+      display: inline-block;
+      width: auto;
+      font-size: 16px;
+      line-height: 36px;
+      color: #0C2357;
+      font-weight: 700;
+  
+      border-bottom: 1px solid #F2CC39;
+    }
+  }
+}

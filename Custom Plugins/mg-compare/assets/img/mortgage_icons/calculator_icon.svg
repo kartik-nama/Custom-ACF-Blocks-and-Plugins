@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28.396 36">
+  <g id="calculator_icon" transform="translate(-0.302)">
+    <path id="Shape" d="M26.635,36H1.76A1.757,1.757,0,0,1,0,34.251V1.749A1.757,1.757,0,0,1,1.76,0H26.635A1.757,1.757,0,0,1,28.4,1.749v32.5A1.757,1.757,0,0,1,26.635,36ZM1.76,1.2a.551.551,0,0,0-.552.549v32.5a.551.551,0,0,0,.552.549H26.635a.551.551,0,0,0,.552-.549V1.749a.551.551,0,0,0-.552-.549Z" transform="translate(0.302)"/>
+    <path id="Shape-2" data-name="Shape" d="M6.646,6.6H0V0H6.646V6.6ZM1.209,1.2V5.4H5.438V1.2Z" transform="translate(3.323 26.4)"/>
+    <path id="Shape-3" data-name="Shape" d="M6.646,6.6H0V0H6.646V6.6ZM1.209,1.2V5.4H5.438V1.2Z" transform="translate(11.177 26.4)"/>
+    <path id="Shape-4" data-name="Shape" d="M6.646,14.4H0V0H6.646V14.4ZM1.209,1.2v12H5.438V1.2Z" transform="translate(19.031 18.6)"/>
+    <path id="Shape-5" data-name="Shape" d="M6.646,6.6H0V0H6.646V6.6ZM1.209,1.2V5.4H5.438V1.2Z" transform="translate(3.323 18.6)"/>
+    <path id="Shape-6" data-name="Shape" d="M6.646,6.6H0V0H6.646V6.6ZM1.209,1.2V5.4H5.438V1.2Z" transform="translate(11.177 18.6)"/>
+    <path id="Shape-7" data-name="Shape" d="M6.646,6.6H0V0H6.646V6.6ZM1.209,1.2V5.4H5.438V1.2Z" transform="translate(3.323 10.8)"/>
+    <path id="Shape-8" data-name="Shape" d="M6.646,6.6H0V0H6.646V6.6ZM1.209,1.2V5.4H5.438V1.2Z" transform="translate(11.177 10.8)"/>
+    <path id="Shape-9" data-name="Shape" d="M6.646,6.6H0V0H6.646V6.6ZM1.209,1.2V5.4H5.438V1.2Z" transform="translate(19.031 10.8)"/>
+    <path id="Shape-10" data-name="Shape" d="M22.354,6H0V0H22.354V6ZM1.209,1.2V4.8H21.146V1.2Z" transform="translate(3.323 3)"/>
+  </g>
+</svg>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            table{
+                width:700px;
+            }
+            td{
+                vertical-align:top;
+                border-bottom:1px solid #333
+            }
+            tr td:first-of-type{
+                font-weight:bold;
+            }
+        </style>
+    </head>
+    <body>
+
+        Hallo,<br/>
+
+        <p>Er is een nieuwe aanvraag binnengekomen.<p>
+        <br/>
+        <strong>Gegevens aanvraag:</strong>
+        <table>
+            <tr>
+                <td style="width:250px;">Aanhef</td>
+                <td style="width:450px;">{salutation}</td>
+            </tr>
+            <tr>
+                <td>Voornaam</td>
+                <td>{first_name}</td>
+            </tr>
+            <tr>
+                <td>Achternaam</td>
+                <td>{last_name}</td>
+            </tr>
+            <tr>
+                <td>E-mail</td>
+                <td>{email}</td>
+            </tr>
+            <tr>
+                <td>Telefoon</td>
+                <td>{phone}</td>
+            </tr>
+            <tr>
+                <td>Straat</td>
+                <td>{street}</td>
+            </tr>
+            <tr>
+                <td>Huisnummer</td>
+                <td>{house_number}</td>
+            </tr>
+            <tr>
+                <td>Postcode</td>
+                <td>{zipcode}</td>
+            </tr>
+            <tr>
+                <td>Stad</td>
+                <td>{city}</td>
+            </tr>
+            <tr>
+                <td>Best bereikbaar</td>
+                <td>{availability}</td>
+            </tr>
+            <tr>
+                <td>Opmerkingen</td>
+                <td>{comments}</td>
+            </tr>
+            <tr>
+                <td>Geselecteerde banken</td>
+                <td>{selected_banks}</td>
+            </tr>
+        </table>
+
+        <table style="display:{search_house};">
+            <tr>
+                <td style="width:250px;">Situatie</td>
+                <td style="width:450px;">Op zoek naar woning</td>
+            </tr>
+            <tr>
+                <td>Vraag</td>
+                <td>{question_search_house}</td>
+            </tr>
+        </table>
+
+        <table style="display:{house_found};">
+            <tr>
+                <td style="width:250px;">Situatie</td>
+                <td style="width:450px;">Woning gevonden</td>
+            </tr>
+            <tr>
+                <td>Vraag</td>
+                <td>{question_house_found}</td>
+            </tr>
+            <tr>
+                <td>Informatie</td>
+                <td>{information_house_found}</td>
+            </tr>
+        </table>
+        <table style="display:{refinance_house};">
+            <tr>
+                <td style="width:250px;">Situatie</td>
+                <td style="width:450px;">Herfinanciering woning</td>
+            </tr>
+            <tr>
+                <td>Informatie</td>
+                <td>{information_refinance_house}</td>
+            </tr>
+        </table>
+        <table style="">
+            <tr>
+                <td style="width:250px;">Huisbank</td>
+                <td style="width:450px;">{home_bank}</td>
+            </tr>
+            <tr>
+                <td>Eigen inbreng</td>
+                <td>{own_deposit}</td>
+            </tr>
+            <tr>
+                <td>Lopende credieten (maandelijkse aflossing)</td>
+                <td>{current_monthly_redeem}</td>
+            </tr>
+            <tr>
+                <td>Type inkomen</td>
+                <td>{income_type}</td>
+            </tr>
+            <tr>
+                <td>Netto maandinkomen</td>
+                <td>{buyer_monthly_income}</td>
+            </tr>
+            <tr>
+                <td>Overige maandelijkse inkomsten</td>
+                <td>{buyer_amount_other_monthly_income}</td>
+            </tr>
+            <tr>
+                <td>Alimentatie</td>
+                <td>{buyer_amount_monthly_alimentation}</td>
+            </tr>
+        </table>
+        <table style="display:{buy_with_partner};">
+            <tr>
+                <td style="width:250px;">Maandelijkse inkomsten partner</td>
+                <td style="width:450px;">{partner_monthly_income}</td>
+            </tr>
+            <tr>
+                <td>Overige maandelijkse inkomsten partner</td>
+                <td>{partner_amount_other_monthly_income}</td>
+            </tr>
+            <tr>
+                <td>Lopende kredieten partner (maandelijkse aflossing)</td>
+                <td>{partner_current_monthly_redeem}</td>
+            </tr>
+        </table>
+    </body>
+</html>

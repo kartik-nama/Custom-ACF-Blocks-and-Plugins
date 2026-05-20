@@ -1,0 +1,128 @@
+.step1 {
+  .mortgage-tutorial {
+    margin-bottom: 50px;
+
+    p { margin-bottom: 0; }
+  }
+
+  #selections {
+
+  }
+
+  .br-select {
+    min-height: 72px;
+    display: flex;
+    border: 1px solid #cdcdcd;
+    padding: 13px 0;
+
+    .br-select__text {
+      width: 270px;
+      display: flex;
+
+      p {
+        color: #4d4d4d;
+        font-family: 'Lato',sans-serif;
+        font-size: 16px;
+        display: inline;
+        margin-bottom: 0;
+        align-self: center;
+        line-height: 16px;
+        padding-left: 18px;
+        font-weight: 700;
+      }
+    }
+
+    .br-select__input {
+      flex-grow: 1;
+      padding-right: 15px;
+    }
+  }
+
+  .br-selected {
+    display: flex;
+    border: 1px solid #cdcdcd;
+    padding: 18px 0;
+    min-height: 95px;
+    margin-bottom: 12px;
+    position: relative;
+  }
+
+  .br-selected__number {
+    width: 44px;
+    display: flex;
+    flex-shrink: 0;
+    height: 57px;
+
+    span {
+      align-self: center;
+      text-align: center;
+      width: 100%;
+    }
+  }
+
+  .br-selected__provider {
+    display: flex;
+    width: 230px;
+    flex-shrink: 0;
+    max-height: 92px;
+    justify-content: center;
+    position: relative;
+
+    img {
+      max-height: 100%;
+      align-self: center;
+      position: absolute;
+      max-width: 50%;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%,-50%);
+    }
+  }
+
+  .mortgage_selected__info {
+    display: none;
+  }
+
+  .mortgage_salutation {
+    > .wrapper-radios {
+      display: flex;
+      flex-direction: row;
+      width: 100%;
+    }
+  }
+
+  #br_form_zipcode { 
+    width: calc(40% - 10px); 
+    margin-right: 10px; 
+  }
+
+  #br_form_city { width: 60%; }
+
+  #br_form_street {
+    width: calc(80% - 10px);
+    margin-right: 10px;
+  }
+  
+  #br_form_housenumber {
+    width: 20%;
+  }
+
+  .br-selected__delete {
+    position: absolute;
+    right: 10px;
+    top: 4px;
+
+    button {
+      align-self: center;
+      border: none;
+      background: 0 0;
+      padding: 0;
+      margin-top: 4px;
+    }
+  }
+
+  .tip-block {
+    padding: 0 16px;
+    margin-bottom: 50px;
+  }
+}

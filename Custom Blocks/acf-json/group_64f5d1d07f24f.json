@@ -1,0 +1,45 @@
+{
+    "key": "group_64f5d1d07f24f",
+    "title": "Block: Finalo Shortcode For Bank",
+    "fields": [
+        {
+            "key": "field_64f5d2a2d1b33",
+            "label": "Finalo Shortcode",
+            "name": "finalo_shortcode",
+            "type": "text",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": "",
+            "translations": "translate"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "acf\/bank-product-finalo-shortcode-relation"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1693832305
+}

@@ -1,0 +1,43 @@
+.bs__tabs_data_content {
+  text-align: left;
+
+  .bs__content_tab {
+    h3 {
+      margin-top: 1em;
+    }
+
+    p {
+      @extend .container;
+      @extend .row;
+
+      > span, > button {
+        margin-top: -2px;
+      }
+
+      > span {
+        @extend .col-md-4;
+        align-self: flex-start;
+      }
+      
+      > button {
+        @extend .col-md-1;
+        align-self: flex-start;
+        justify-self: flex-end;
+      }
+
+      > img, > a {
+        padding: 0;
+        display: inline-block;
+        width: auto;
+      }
+
+      > img {
+        margin-right: 5px;
+      }
+
+      a {
+        color: #0c2357;
+      }
+    }
+  }
+}

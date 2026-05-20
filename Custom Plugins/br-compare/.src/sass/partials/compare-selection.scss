@@ -1,0 +1,101 @@
+.bs_wrapper_compare_selection {
+  height: 100px;
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: #FBFBFB;
+  z-index: 99;
+}
+
+.bs_compare_selection {
+  height: 100px;
+  width: 890px;
+  margin: 0 auto;
+}
+
+.bs_compare_selected {
+  height: 55px;
+  width: 209px;
+  display: inline-block;
+  margin-right: 35px;
+  margin-top: 24px;
+  background-color: #fff;
+  position: relative;
+}
+
+.bs_compare_selection_empty {
+  height: 55px;
+  width: 209px;
+  border: 2px dashed #979797;
+  border-radius: 10px;
+  display: inline-block;
+  margin-right: 35px;
+  margin-top: 24px;
+  background-color: #fff;
+}
+
+.bs_compare_seleced_logo {
+  width: 115px;
+  margin: 0 auto;
+  height: 55px;
+  position: relative;
+
+  > img {
+    position: absolute;
+    max-width: 80%;
+    max-height: 80%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+.bs_compare_remove {
+  border: none;
+  background: 0;
+  position: absolute;
+  right: -17px;
+  top: -13px;
+
+  > img {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.bs_compare_error {
+  height: 55px;
+  width: 143px;
+  border-radius: 5px;
+  display: inline-block;
+  font-size: 12px;
+  vertical-align: text-bottom;
+  padding-top: 4px;
+}
+
+.bs_compare_selected_info {
+  display: none;
+}
+
+.bs_compare_button {
+  color: #0c2357;
+  position: relative;
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 700;
+  padding: 22px 20px;
+  border-radius: 16px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  -webkit-transition: color .4s,background-color .4s;
+  transition: color .4s,background-color .4s;
+  height: auto;
+  width: auto;
+  background-color: #99D3ED;
+  top: -22px;
+
+  &:hover {
+    background-color: #EBF6FB;
+  }
+}

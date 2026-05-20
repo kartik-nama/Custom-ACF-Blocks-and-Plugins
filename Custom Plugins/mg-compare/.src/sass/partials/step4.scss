@@ -1,0 +1,45 @@
+.step4 {
+  .follow-block {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    > span {
+      display: block;
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: #4d4d4d;
+      width: 100%;
+    }
+  }
+
+  .follow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0;
+    justify-self: left;
+    margin-bottom: 50px;
+
+    background-color: $primary;
+    height: 48px;
+    width: 48px;
+    border-radius: 16px;
+    margin-left: 10px;
+    transition: background-color .4s ease-in-out;
+
+    img {
+      width: 32px;
+      height: 32px;
+    }
+
+    &:first-child {
+      margin-left: 0;
+    }
+
+    &:hover {
+      background-color: #F2CC39;
+    }
+  }
+}

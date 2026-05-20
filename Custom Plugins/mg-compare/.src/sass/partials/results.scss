@@ -1,0 +1,9 @@
+.bs_results {
+  border-left: 1px solid #cfcfcf;
+  padding: 0 0 0 50px;
+
+  @include media-breakpoint-down(lg) {
+    border: 0;
+    padding-left: 0;
+  }
+}

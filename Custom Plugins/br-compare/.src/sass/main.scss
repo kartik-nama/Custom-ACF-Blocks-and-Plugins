@@ -1,0 +1,22 @@
+//See: https://getbootstrap.com/docs/5.0/customize/optimize/
+@import "../../node_modules/bootstrap/scss/functions";
+@import "../../node_modules/bootstrap/scss/variables";
+@import "../../node_modules/bootstrap/scss/maps";
+@import "../../node_modules/bootstrap/scss/mixins";
+@import "../../node_modules/bootstrap/scss/utilities";
+
+@import "../../node_modules/bootstrap/scss/containers";
+@import "../../node_modules/bootstrap/scss/grid";
+
+//
+@import 'partials/base.scss';
+@import 'partials/forms.scss';
+@import 'partials/buttons.scss';
+@import 'partials/filters.scss';
+@import 'partials/results.scss';
+@import 'partials/result.scss';
+@import 'partials/more-info.scss';
+@import 'partials/tabs.scss';
+@import 'partials/loading-container.scss';
+@import 'partials/compare-selection.scss';
+@import 'partials/compare-table.scss';

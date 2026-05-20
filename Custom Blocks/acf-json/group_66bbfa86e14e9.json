@@ -1,0 +1,553 @@
+{
+    "key": "group_66bbfa86e14e9",
+    "title": "Voor Beginner Last Right Section",
+    "fields": [
+        {
+            "key": "field_66c4bc2914281",
+            "label": "Loan Description",
+            "name": "loan_description",
+            "type": "repeater",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "collapsed": "",
+            "min": 0,
+            "max": 0,
+            "layout": "block",
+            "button_label": "",
+            "sub_fields": [
+                {
+                    "key": "field_66c4bc3414282",
+                    "label": "Loan First Heading",
+                    "name": "loan_first_heading",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "Condimentum cursus dictum sit",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "translations": "translate"
+                },
+                {
+                    "key": "field_66c4bc6214283",
+                    "label": "Loan Second Heading",
+                    "name": "loan_second_heading",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "Condimentum cursus dictum sit Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "translations": "translate"
+                },
+                {
+                    "key": "field_66c4bc6f14284",
+                    "label": "Loan Content",
+                    "name": "loan_content",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "translations": "translate"
+                }
+            ]
+        },
+        {
+            "key": "field_66c4bc7e14285",
+            "label": "Right Ebook First",
+            "name": "right_ebook_first",
+            "type": "repeater",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "collapsed": "",
+            "min": 0,
+            "max": 0,
+            "layout": "block",
+            "button_label": "",
+            "sub_fields": [
+                {
+                    "key": "field_66c4bc8a14286",
+                    "label": "Right Ebook Image",
+                    "name": "right_ebook_image",
+                    "type": "image",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "preview_size": "full",
+                    "library": "all",
+                    "min_width": "",
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": "",
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": "",
+                    "translations": "copy_once"
+                },
+                {
+                    "key": "field_66c4bc9c14287",
+                    "label": "Right Ebook Title",
+                    "name": "right_ebook_title",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "Download nu ons E-book met daarin de 25 meest gemaakte beleggingsfouten",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "translations": "translate"
+                },
+                {
+                    "key": "field_66c4bca514288",
+                    "label": "Right Ebook Button Text",
+                    "name": "right_ebook_button_text",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "Download ons E-Book",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "translations": "translate"
+                },
+                {
+                    "key": "field_66c4bcc814289",
+                    "label": "Right Ebook Button URL",
+                    "name": "right_ebook_button_url",
+                    "type": "url",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#",
+                    "placeholder": "",
+                    "translations": "copy_once"
+                }
+            ]
+        },
+        {
+            "key": "field_66c50113d5c75",
+            "label": "Loan Description Second Heading",
+            "name": "loan_description_second_heading",
+            "type": "text",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Condimentum cursus dictum sit",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": "",
+            "translations": "translate"
+        },
+        {
+            "key": "field_66c50139d5c76",
+            "label": "Loan Description Second Content",
+            "name": "loan_description_second_content",
+            "type": "text",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": "",
+            "translations": "translate"
+        },
+        {
+            "key": "field_66c5015dd5c77",
+            "label": "Loan Description Video",
+            "name": "loan_description_video",
+            "type": "oembed",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "width": "",
+            "height": "",
+            "translations": "copy_once"
+        },
+        {
+            "key": "field_66c5017ad5c78",
+            "label": "After Video Ebook",
+            "name": "after_video_ebook",
+            "type": "repeater",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "collapsed": "",
+            "min": 0,
+            "max": 0,
+            "layout": "block",
+            "button_label": "",
+            "sub_fields": [
+                {
+                    "key": "field_66c501c3d5c79",
+                    "label": "Video Ebook Logo",
+                    "name": "video_ebook_logo",
+                    "type": "image",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "return_format": "array",
+                    "preview_size": "full",
+                    "library": "all",
+                    "min_width": "",
+                    "min_height": "",
+                    "min_size": "",
+                    "max_width": "",
+                    "max_height": "",
+                    "max_size": "",
+                    "mime_types": "",
+                    "translations": "copy_once"
+                },
+                {
+                    "key": "field_66c501e7d5c7a",
+                    "label": "Video Ebook Title",
+                    "name": "video_ebook_title",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "De beste beleggers van Belgie leren jou alles wat ze weten",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "translations": "translate"
+                },
+                {
+                    "key": "field_66c50206d5c7b",
+                    "label": "Video Ebook Button Text",
+                    "name": "video_ebook_button_text",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "Ga naar de cursus",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "translations": "translate"
+                },
+                {
+                    "key": "field_66c5023fd5c7c",
+                    "label": "Video Ebook URL",
+                    "name": "video_ebook_url",
+                    "type": "url",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "#",
+                    "placeholder": "",
+                    "translations": "copy_once"
+                }
+            ]
+        },
+        {
+            "key": "field_66c4bdb459a8b",
+            "label": "After Video Section",
+            "name": "after_video_section",
+            "type": "repeater",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "collapsed": "",
+            "min": 0,
+            "max": 0,
+            "layout": "block",
+            "button_label": "",
+            "sub_fields": [
+                {
+                    "key": "field_66c4bdc059a8c",
+                    "label": "After Video Heading",
+                    "name": "after_video_heading",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "Condimentum cursus dictum sit",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "translations": "translate"
+                },
+                {
+                    "key": "field_66c4bdcf59a8d",
+                    "label": "After Video Content",
+                    "name": "after_video_content",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui l",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "translations": "translate"
+                },
+                {
+                    "key": "field_66c4bddb59a8e",
+                    "label": "End Ebook Section",
+                    "name": "end_ebook_section",
+                    "type": "repeater",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "collapsed": "",
+                    "min": 0,
+                    "max": 0,
+                    "layout": "block",
+                    "button_label": "",
+                    "sub_fields": [
+                        {
+                            "key": "field_66c4bde959a8f",
+                            "label": "End Ebook Logo",
+                            "name": "end_ebook_logo",
+                            "type": "image",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "array",
+                            "preview_size": "full",
+                            "library": "all",
+                            "min_width": "",
+                            "min_height": "",
+                            "min_size": "",
+                            "max_width": "",
+                            "max_height": "",
+                            "max_size": "",
+                            "mime_types": "",
+                            "translations": "copy_once"
+                        },
+                        {
+                            "key": "field_66c4bdfb59a90",
+                            "label": "End Ebook Title",
+                            "name": "end_ebook_title",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Download nu ons E-book met daarin de 25 meest gemaakte beleggingsfouten",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "maxlength": "",
+                            "translations": "translate"
+                        },
+                        {
+                            "key": "field_66c4be0f59a91",
+                            "label": "End Ebook Content",
+                            "name": "end_ebook_content",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "maxlength": "",
+                            "translations": "translate"
+                        },
+                        {
+                            "key": "field_66c4be1c59a92",
+                            "label": "End Ebook Button Text",
+                            "name": "end_ebook_button_text",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Download ons E-Book",
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": "",
+                            "maxlength": "",
+                            "translations": "translate"
+                        },
+                        {
+                            "key": "field_66c4be3759a93",
+                            "label": "End Ebook Button URL",
+                            "name": "end_ebook_button_url",
+                            "type": "url",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "#",
+                            "placeholder": "",
+                            "translations": "copy_once"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "acf\/custom-finance-loan-block"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1723676982
+}

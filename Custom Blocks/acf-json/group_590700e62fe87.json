@@ -1,0 +1,218 @@
+{
+    "key": "group_590700e62fe87",
+    "title": "Tabel",
+    "fields": [
+        {
+            "key": "field_5907021ab881c",
+            "label": "Tabel op deze pagina",
+            "name": "bank-tabel",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "persoonlijke-leningen": "Persoonlijke leningen",
+                "samenvoegen-leningen": "Samenvoegen van leningen",
+                "hypothecaire-leningen": "Hypothecaire leningen",
+                "autoleningen": "Autoleningen",
+                "renovatieleningen": "Renovatieleningen",
+                "groene-leningen": "Groene leningen",
+                "spaarrekeningen": "Spaarrekeningen",
+                "tak21": "Tak 21 spaarverzekeringen",
+                "pensioen": "Pensioenspaarverzekering",
+                "langetermijnsparen": "Langetermijnsparen",
+                "spaarabonnementen": "Spaarabonnementen",
+                "spaarrekeningen-baby": "Spaarrekeningen voor baby's en jongeren",
+                "spaarrekeningen-ondernemingen": "Spaarrekeningen voor ondernemingen",
+                "spaartest": "Spaartest",
+                "spaarsimulator": "Spaarsimulator",
+                "bank-ratings": "Ratings en waarborgfondsen banken",
+                "kasbons": "Kasbons",
+                "termijnrekeningen": "Termijnrekeningen",
+                "brokers": "Brokers",
+                "pensioenspaarfondsen": "Pensioenspaarfondsen",
+                "transfer-kosten": "Kosten voor een transfer van effecten",
+                "kredietkaarten": "Kredietkaarten",
+                "gratis-zichtrekeningen": "Gratis zichtrekeningen",
+                "nalatenschapsdossier": "Kosten nalatenschapsdossier bij de banken",
+                "banks": "Banks Lijst van bankidentificatiecodes (BIC)"
+            },
+            "default_value": false,
+            "allow_null": 0,
+            "multiple": 0,
+            "ui": 1,
+            "ajax": 0,
+            "return_format": "value",
+            "translations": "copy_once",
+            "placeholder": ""
+        },
+        {
+            "key": "field_5a8699ae2d78f",
+            "label": "Volgorde in tabel",
+            "name": "table-order-override",
+            "type": "select",
+            "instructions": "Sla eerst de pagina op als u een wijziging aanbrengt in 'Tabel op deze pagina'. Daarna kunt u de volgorde in de tabel aanpast.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "wpml_cf_preferences": 3,
+            "choices": [],
+            "default_value": [],
+            "allow_null": 1,
+            "multiple": 1,
+            "ui": 1,
+            "ajax": 0,
+            "return_format": "array",
+            "placeholder": ""
+        },
+        {
+            "key": "field_59087069454b5",
+            "label": "Initiele filter voor Bedrag\/maand",
+            "name": "bank-default-bedragmaand",
+            "type": "taxonomy",
+            "instructions": "Wanneer van toepassing.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "taxonomy": "bank-bedrag-maand",
+            "field_type": "select",
+            "allow_null": 1,
+            "add_term": 0,
+            "save_terms": 0,
+            "load_terms": 0,
+            "return_format": "id",
+            "translations": "copy_once",
+            "multiple": 0
+        },
+        {
+            "key": "field_5908715699df9",
+            "label": "Initiele filter voor Rente duur",
+            "name": "bank-default-renteduur",
+            "type": "taxonomy",
+            "instructions": "Wanneer van toepassing.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "wpml_cf_preferences": 3,
+            "taxonomy": "bank-rente-duur",
+            "field_type": "select",
+            "allow_null": 1,
+            "add_term": 0,
+            "save_terms": 0,
+            "load_terms": 0,
+            "return_format": "id",
+            "multiple": 0
+        },
+        {
+            "key": "field_590c49cf40b54",
+            "label": "Initiele filter voor Broker bedrag",
+            "name": "bank-default-brokerbedrag",
+            "type": "taxonomy",
+            "instructions": "Wanneer van toepassing.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "wpml_cf_preferences": 3,
+            "taxonomy": "bank-broker-bedrag",
+            "field_type": "select",
+            "allow_null": 1,
+            "add_term": 0,
+            "save_terms": 0,
+            "load_terms": 0,
+            "return_format": "id",
+            "multiple": 0
+        },
+        {
+            "key": "field_590eed39267da",
+            "label": "Initiele filter voor Termijn duur",
+            "name": "bank-default-termijn-duur",
+            "type": "taxonomy",
+            "instructions": "Wanneer van toepassing.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "wpml_cf_preferences": 3,
+            "taxonomy": "bank-termijn-duur",
+            "field_type": "select",
+            "allow_null": 1,
+            "add_term": 0,
+            "save_terms": 0,
+            "load_terms": 0,
+            "return_format": "id",
+            "multiple": 0
+        },
+        {
+            "key": "field_590c13c2064c2",
+            "label": "Toon dit jaar in de rendement kolom van spaarverzekeringen",
+            "name": "bank-rendement-jaar",
+            "type": "number",
+            "instructions": "Wanneer van toepassing.",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "wpml_cf_preferences": 3,
+            "default_value": "",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "min": "",
+            "max": "",
+            "step": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "template-tabel.php"
+            }
+        ],
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "acf\/post-category-template-table-block"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1693205977
+}

@@ -1,0 +1,87 @@
+{
+    "key": "group_641c068a5f25c",
+    "title": "Clone: Border radius",
+    "fields": [
+        {
+            "key": "field_64213bf6a5808",
+            "label": "Radius",
+            "name": "select_radius_option",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "Default": "Default"
+            },
+            "default_value": false,
+            "allow_null": 1,
+            "multiple": 0,
+            "ui": 0,
+            "return_format": "value",
+            "translations": "copy_once",
+            "ajax": 0,
+            "placeholder": ""
+        },
+        {
+            "key": "field_64213e5aa5809",
+            "label": "Select corners",
+            "name": "select_side",
+            "type": "checkbox",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": [
+                [
+                    {
+                        "field": "field_64213bf6a5808",
+                        "operator": "==",
+                        "value": "Default"
+                    }
+                ]
+            ],
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "Top-Left": "Top-Left",
+                "Top-Right": "Top-Right",
+                "Bottom-Right": "Bottom-Right",
+                "Bottom-Left": "Bottom-Left"
+            },
+            "allow_custom": 0,
+            "default_value": [
+                "Bottom-Left"
+            ],
+            "layout": "vertical",
+            "toggle": 0,
+            "return_format": "value",
+            "translations": "copy_once",
+            "save_custom": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "!=",
+                "value": "all"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1683114471
+}

@@ -1,0 +1,52 @@
+{
+    "key": "group_64b907840dfca",
+    "title": "Page Template : Broker Results",
+    "fields": [
+        {
+            "key": "field_64b908e274de7",
+            "label": "Filter Types",
+            "name": "filter_type",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "account_type_online_broker": "Online brokers",
+                "account_type_security_account": "Effectenrekeningen",
+                "tools_asset_management": "Vermogensbeheer"
+            },
+            "default_value": [],
+            "allow_null": 1,
+            "multiple": 1,
+            "ui": 1,
+            "ajax": 1,
+            "return_format": "value",
+            "translations": "copy_once",
+            "placeholder": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "..\/tpl\/compare-brokers.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1689923526
+}

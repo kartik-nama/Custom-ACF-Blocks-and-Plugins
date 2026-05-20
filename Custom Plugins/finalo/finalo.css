@@ -1,0 +1,317 @@
+/* General Rules */
+.finalo {
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box; 
+	margin: 20px 0 0 0;
+	font-size:16px;
+	text-align:center;
+}
+
+/* Grid */
+.finalo_grid {display:grid;grid-template-columns:30% 68%;grid-column-gap: 2%;}
+
+/* Sliders */
+.finalo-range {margin-bottom: 32px;}
+
+.finaloslider,
+.finaloslider__fill {
+	background: #e6e6e6;display: block;height: 8em;
+	box-sizing: border-box;
+	border-radius: 4em;
+}
+
+.finaloslider {
+	position: relative;
+	height: 8px;
+	width: 100%;
+	margin:1em 0;
+}
+
+.finaloslider--disabled {
+	filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=40);
+	opacity: 0.4;
+}
+
+.finaloslider__fill {
+	height: 8px;
+	width: 100%;
+	background: #343848;
+	position: absolute;
+	top: 0;
+}
+
+.finaloslider__handle {
+	background: #ffffff;
+	cursor: pointer;
+	display: inline-block;
+	width: 24px;
+	height:24px;
+	position: absolute;
+	top: -11px;
+	border-radius: 50%;
+	border: 3px solid #343848;
+	box-sizing: content-box !important;
+}
+
+.finalo-outputs {border: 1px solid #343848;padding:20px;color:#343838;}
+
+.finalo-outputs .monthlyblurb {text-align: center;color:#ffffff;}
+.finalo-outputs table {width:100%;}
+.finalo-outputs .outputtable {padding: 10px 0 0 0;}
+.finalo-outputs .outputtable .output-values {text-align: right;}
+.finalo-outputs td {padding:2px;text-align: center;}
+
+.finalo .amountinput {border:1px solid #666;padding:6px;border-radius: 5px;}
+.finalo .amountinput input[type=text] {border:none;font-family: inherit;font-size: inherit;color:#343848;}
+
+.finalo h2 {text-align: center;padding: 0 0 12px 0;}
+
+.finalo h2.finalo_title {text-align:left;padding: 0 0 12px 0;}
+
+.finalo .finalo_extra_top {border: 1px solid #ccc;background-color: #fff; padding: 12px;border-radius: 5px;margin-bottom:12px;}
+
+.finalo .finalo_option {}
+
+/* Slider Outputs */
+
+.finalo_slider_output { font-size: 25px; text-align: center; }
+.finalo_slider_output div { line-height: 25px; }
+
+.finalo_rates { position: relative;}
+.finalo_rates .more_info a {color: #FFF !important;}
+
+.finalo-slideroutput {margin-bottom:20px; display: none; }
+.finalo-slideroutput:after, .finalo-range:after {visibility: hidden;display: block;font-size: 0;content: " ";clear: both;height: 0;}
+
+.finalo .main_output { padding-bottom: 14px; clear:both;}
+
+.finalo_notice {color: #666666;font-style: italic;}
+
+.output { clear: both; }
+
+/* Company Box Rules */
+.finalo_box { margin-top: 16px; border: 3px solid #C3C4C6; text-align: center;background: #FFF;position:relative;box-sizing: border-box;border-radius: 13px;padding: 20px;}
+
+.finalo_box .full {display:block;}
+.finalo_box .mobile {display:none;}
+
+/* Top row */
+.finalo_box .full .toprow {display:grid;grid-template-columns:25% 20% 30% 25%;align-items: center;}
+.finalo_box .full .company_logo {display:flex;align-items: center;font-size: 16px;justify-content: left;padding: 0;}
+.finalo_box .company_logo img {height: 40px;overflow: hidden;text-align: left;margin-right: 18px;}
+.finalo_box .full .company_name {font-weight: 900;font-size: 16px;border-bottom: 1px solid #ccc;text-align: left;}
+.finalo_box .full .company_details {padding: 10px 0;}
+.finalo_box .full .company_details a {color: #343848;text-decoration: none;}
+.finalo_box .full .company_details span {font-size: 12px;}
+.finalo_box .full .company_details b {font-size:24px;}
+
+.finalo_box .mobile .company_logo {display:flex;align-items:baseline;font-size: 16px;justify-content: left;padding: 0;border-bottom: 1px solid #ccc;}
+
+.finalo_box .mobile .mobile_details {display:grid;grid-template-columns:50% 50%;margin: 16px 0;}
+
+.finalo_box .company_apply a {background-color: orange; width:100%;display: block;cursor: pointer;height: 40px;line-height: 40px;text-decoration: none;color:#343848;border-radius: 12px;}
+
+/* More Info Link */
+.readmore { color: #86c332; text-decoration: none;margin-right: 16px;}
+
+/* Company Page Link*/
+.reviews { color: #0da1ed; text-decoration: none; }
+
+/* Filters */
+.finalo .filters {border: 1px solid #C3C4C6;background-color: #fff; padding: 6px;margin: 12px 0;text-align: left;}
+.finalo .filterbox {margin-top: 12px;}
+.finalo .filterboxlabel {display:none;cursor: pointer;color: #343848;}
+.finalo .filterslabel {display:block;}
+
+.finalo_filter {display: block; position: relative; padding-left: 25px; margin: 6px 18px 6px 0; cursor: pointer;-webkit-user-select: none;-moz-user-select: none;-ms-user-select: none;user-select: none;}
+.finalo_filter input {position: absolute; opacity: 0; cursor: pointer; height: 0; width: 0;}
+.checkmark {position: absolute; top: 0; left: 0; height: 18px; width: 18px; background-color: #eee; border: 1px solid #164C81;}
+.finalo_filter:hover input ~ .checkmark {background-color: #ccc;}
+.finalo_filter input:checked ~ .checkmark {background-color: #164C81;}
+.checkmark:after {content: ""; position: absolute; display: none;}
+.finalo_filter input:checked ~ .checkmark:after {display: block;}
+.checkmark:after {left: 6px; top: 2px; width: 5px; height: 10px; border: solid white; border-width: 0 3px 3px 0; -webkit-transform: rotate(45deg); -ms-transform: rotate(45deg); transform: rotate(45deg);}
+
+/* Sorting */
+.finalo .sorting {clear:both;}
+.finalo .sorting input[type=radio]+label {margin: 0 6px 6px 0; cursor: pointer;-webkit-user-select: none;-moz-user-select: none;-ms-user-select: none;user-select: none;border: 2px solid #347fff;background-color: #F0F8FF; border-radius: 15px;padding:3px 6px;line-height: 20px;white-space: nowrap;display: inline-block;}
+.finalo .sorting input[type="radio"] {display: none;}
+.finalo .sorting input[type="radio"]:checked + label {background-color: #0da1ed;color:#ffffff;outline: 0;}
+
+/* Buttons */
+.finalo .ratepaylabel {text-align: left;font-weight: 900;}
+
+.finaloselector {display: grid;
+	grid-template-columns: 49.5% 49.5%;
+	grid-gap: 1%;
+	margin: 0 0 24px 0;
+}
+.finaloselector input[type="radio"] {
+  opacity: 0;
+  position: fixed;
+  width: 0;
+}
+.finaloselector label {
+	display: inline-block;
+	text-align: center;
+	line-height: 30px;
+	font-weight: 900;
+	background-color:#cce6ff;
+	color: #164C81;
+	cursor: pointer;
+}
+.finaloselector label:hover, .finaloselector input[type="radio"]:checked + label {background-color:#164C81;color:#FFFFFF;}
+
+/* numbering */
+.finalo .numbering {
+	position:absolute;
+	left:15px;
+	top:-15px;
+	z-index:5;
+	overflow:hidden;
+	width:30px;
+	height:30px;
+	font-size:18px;
+	padding: 4px 0 0 0;
+	text-align: center;
+	background: #369e71;
+	border-radius: 15px;
+	color: #FFF;
+}
+
+/* Radio Buttons */
+.checkradio ul, .checkradio li { list-style: none; position: relative;}
+.checkradio ul {padding: 0 !important; margin: 0 !important;  width: 100%;}
+.checkradio li {float: left;text-align: left; padding: 0 20px 10px 0;}
+.checkradio li.label {float: left;color:#343848; padding-left: 0;}
+
+.checkradio input[type=radio]:not(old){width: 2em;margin: 0;padding: 0;font-size: 1em;opacity: 0;}
+.checkradio input[type=radio]:not(old) + label{display: inline-block;margin-left: -2em;line-height: 1.5em;}
+.checkradio input[type=radio]:not(old) + label > span{display: inline-block;width: 1em;height: 1em;margin: 0.25em 0.5em 0.25em 0.25em;border: 3px solid #888;border-radius: 0.5em;background: #FFF;vertical-align: bottom;}
+.checkradio input[type=radio]:not(old):checked + label > span{background: #888888;}
+
+/* Dropdown */
+.finalo .selectordiv {position:relative;}
+.finalo .selectordiv select {
+	border: 1px solid #164C81;
+	margin: 0 0 10px 0;
+	width: 100%;
+	box-sizing: border-box;
+	color: #343848;
+	font-size: 16px;
+	outline: none;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	background: white;
+	padding: 6px;
+}
+
+.finalo .selectordiv select:-moz-focusring {color: transparent;text-shadow: 0 0 0 #000;}
+
+.finalo .selectordiv:after {
+	content: '\3009';
+	font: 17px;
+	color: #164C81;
+	-webkit-transform: rotate(90deg);
+	-moz-transform: rotate(90deg);
+	-ms-transform: rotate(90deg);
+	transform: rotate(90deg);
+	right: 11px;
+	top: 9px;
+	padding: 0 0 2px;
+	position: absolute;
+	pointer-events: none;
+}
+
+
+/* Circle Rules */
+.finalo-down 	{ height: 25px; width: 25px; position: absolute; top: 0; left: 0; border-radius: 12.5px; border: 2px solid #343848; }
+.finalo-down:after {
+	content: "";
+	width: 15px;
+	position: absolute;
+	height: 3px;
+	background-color: #343848;
+	top: 50%;
+	margin-top: -1.5px;
+	left: 50%; 
+	margin-left: -7.5px;
+}
+.finalo-up 		{ height: 25px; width: 25px; position: absolute; right: 0; top: 0; border-radius: 12.5px; border: 2px solid #343848; }
+.finalo-up:after {
+	content: "";
+	width: 15px;
+	position: absolute;
+	height: 3px;
+	background-color: #343848;
+	top: 50%;
+	left: 50%; 
+	margin-top: -1.5px;
+	margin-left: -7.5px;
+}
+.finalo-up:before {
+	content: "";
+	width: 3px;
+	position: absolute;
+	height: 15px;
+	background-color: #343848;
+	top: 50%;
+	left: 50%;
+	margin-top: -7.5px;
+	margin-left: -1.5px;
+}
+
+.finalo .output-number	{ line-height: 25px; font-size:17px;color: #666666}
+.finalo .output-number output {color: #343848;}
+.finalo .output-pad		{ padding: 0 25px; line-height: 25px; min-height: 25px; position: relative;text-align:center; }
+.finalo .finalo-up:hover, .finalo-down:hover { background-color: #e6e6e6; cursor: pointer; }
+.finalo .circle-control {
+  -webkit-touch-callout: none; /* iOS Safari */
+	-webkit-user-select: none; /* Safari */
+	 -khtml-user-select: none; /* Konqueror HTML */
+	   -moz-user-select: none; /* Firefox */
+		-ms-user-select: none; /* Internet Explorer/Edge */
+			user-select: none; /* Non-prefixed version, currently
+								  supported by Chrome and Opera */
+}
+
+.rating svg {
+width: 18px;
+height: 18px;
+margin-left: 4px;
+}
+.compare-table.finalo-compare-data-table .rating {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    align-content: center;
+}
+
+.no-offers{display:none;}
+
+@media only screen and (max-width: 700px) {
+	.checklabel li { width: 50%; float: left;padding: 5px 0 5px 0;}
+}
+
+/* 600px wide screens */
+@media only screen and (max-width: 600px) {
+	.finalo {font-size: 14px;}
+	.finalo_box .full {display:none;}
+	.finalo_box .mobile {display:block;}
+	.finalo .filterbox {display:none;}
+	.finalo .filterboxlabel {display:block;}
+	.filterslabel {display:none;}
+	.finalo_grid {display:block}
+	.finalo_rates {margin-top: 20px;}
+	.finalo_box .company_logo {font-size: 14px;}
+	.finalo_box .midrow.full {display:none}
+	.finalo_box .midrow.mobile {display:grid;grid-template-columns: 33% 33% 33%;grid-column-gap: 1%;}
+	.finalo_box .lowrow {display:block}
+	.finalo_box .lowrow.full {display:none;}
+	.finalo_box .lowrow.mobile {display:grid;grid-template-columns: 70% 30%;grid-column-gap: 0;margin-top: 12px;}
+	.finalo_box .lowrow.mobile .company_apply {line-height: 30px;}
+	.company_apply.desktop {display:none}
+}

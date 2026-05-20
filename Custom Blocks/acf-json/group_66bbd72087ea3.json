@@ -1,0 +1,105 @@
+{
+    "key": "group_66bbd72087ea3",
+    "title": "Voor Beginner Question",
+    "fields": [
+        {
+            "key": "field_66c4befa3f70e",
+            "label": "Finance Question Left Heading",
+            "name": "finance_question_left_heading",
+            "type": "text",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Condimentum cursus dictum sit",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": "",
+            "translations": "translate"
+        },
+        {
+            "key": "field_66c4bf053f70f",
+            "label": "Finance Question Left Content",
+            "name": "finance_question_left_content",
+            "type": "text",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.Condimentum cursus dictum sit suspendisse velit donec. Nunc sodales commodo libero faucibus sed dui lacus. A nec, lectus interdum tristique odio.Condimentum cursus dictum sit.",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": "",
+            "translations": "translate"
+        },
+        {
+            "key": "field_66c4bf0f3f710",
+            "label": "Finance Right Question Heading",
+            "name": "finance_right_question_heading",
+            "type": "text",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Question goes here lorem ipsum?",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": "",
+            "translations": "translate"
+        },
+        {
+            "key": "field_66c4bf1d3f711",
+            "label": "Finance Right Question Content",
+            "name": "finance_right_question_content",
+            "type": "text",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Tellus purus massa parturient fames nulla. In lacus nibh aenean viverra donec adipiscing enim id. Nulla vitae morbi quisque sed lectus massa. Arcu pharetra at non eleifend viverra nisi. Adipiscing pellentesque in sapien sit mattis sagittis. Viverra cras viverra donec suscipit habitasse et fermentum. Ac volutpat vel tincidunt adipiscing arcu dui.",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": "",
+            "translations": "translate"
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "acf\/custom-finance-question-block"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1723676927
+}

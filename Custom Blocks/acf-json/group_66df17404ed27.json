@@ -1,0 +1,106 @@
+{
+    "key": "group_66df17404ed27",
+    "title": "Beleggen Broker Accordion",
+    "fields": [
+        {
+            "key": "field_66df1749ad33d",
+            "label": "Question Accordion Heading",
+            "name": "question_accordion_heading",
+            "type": "text",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "default_value": "Veelgestelde vragen",
+            "placeholder": "",
+            "prepend": "",
+            "append": "",
+            "maxlength": "",
+            "translations": "translate"
+        },
+        {
+            "key": "field_66df17a9ad33e",
+            "label": "Question Accordion",
+            "name": "question_accordion",
+            "type": "repeater",
+            "instructions": "",
+            "required": 1,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "collapsed": "",
+            "min": 0,
+            "max": 0,
+            "layout": "block",
+            "button_label": "",
+            "sub_fields": [
+                {
+                    "key": "field_66df17c2ad33f",
+                    "label": "Question Accordion Text",
+                    "name": "question_accordion_text",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "Question goes here lorem ipsum dolor sit amet?",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "translations": "translate"
+                },
+                {
+                    "key": "field_66df17e7ad340",
+                    "label": "Question Accordion Content",
+                    "name": "question_accordion_content",
+                    "type": "text",
+                    "instructions": "",
+                    "required": 1,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "default_value": "Tellus purus massa parturient fames nulla. In lacus nibh aenean viverra donec adipiscing enim id. Nulla vitae morbi quisque sed lectus massa. Arcu pharetra at non eleifend viverra nisi. Adipiscing pellentesque in sapien sit mattis sagittis. Viverra cras viverra donec suscipit habitasse et fermentum. Ac volutpat vel tincidunt adipiscing arcu dui.",
+                    "placeholder": "",
+                    "prepend": "",
+                    "append": "",
+                    "maxlength": "",
+                    "translations": "translate"
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "acf\/custom-question-accordion-block"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "seamless",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1725896738
+}

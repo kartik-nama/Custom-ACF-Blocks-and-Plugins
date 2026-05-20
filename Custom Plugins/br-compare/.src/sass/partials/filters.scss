@@ -1,0 +1,25 @@
+.bs_filters {
+  padding-right: 50px;
+
+  .bs_filters_inner {
+    .bs_filters_top {
+      color: #0c2357;
+      font-size: 20px;
+      font-weight: 700;
+    }
+  
+    .bs_filters_list {
+      > p {
+        margin: 10px 0 0 0;
+        font-size: 18px;
+        font-weight: 700;
+        color: #0c2357;
+        line-height: 25px;
+      }
+    }
+  }
+
+  @include media-breakpoint-down(lg) {
+    padding-right: 0;
+  }
+}

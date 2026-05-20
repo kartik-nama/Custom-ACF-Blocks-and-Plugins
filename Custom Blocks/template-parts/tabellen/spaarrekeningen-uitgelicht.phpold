@@ -1,0 +1,64 @@
+<?php
+
+// Note: still uses old code, check other templates /  controller for required improvements
+
+$term_id = 50;
+$term_ids = array( $term_id );
+$term_ids[] = icl_object_id( $term_id, 'bank-rekening-type', true );
+
+// Query
+//todo Cache
+$args = array(
+	'post_type' => 'bank-rekeningen',
+	'post_status' => 'publish',
+	'numberposts' => -1,
+	'fields' => 'ids',
+	'tax_query' => array(
+		array(
+			'taxonomy' => 'bank-rekening-type',
+			//'field' => 'slug',
+			//'terms' => 'spaarrekening',
+			'terms' => $term_ids,
+		),
+	),
+	'meta_query' => array(
+		array(
+			'key' => 'bank-rekening-uitgelicht',
+			'value' => '1',
+		),
+	),
+	'suppress_filters' => false,
+);
+if ( $item = (int) get_query_var( 'item' ) ) {
+	$args['p'] = $item;
+}
+$posts = get_posts( $args );
+$posts = is_array( $posts ) ? $posts : array();
+?>
+
+<div class="bank-tabel-header uk-block uk-block-primary">
+	<div class="uk-grid uk-grid-small">
+		<div class="uk-width-medium-1-10">
+			<?php _e( 'Bank', 'bankshopper' ); ?>
+		</div>
+		<div class="uk-width-medium-1-4">
+			<?php _e( 'Naam van de rekening', 'bankshopper' ); ?>
+		</div>
+		<div class="uk-width-medium-3-20">
+			<?php _e( 'Basisrente', 'bankshopper' ); ?>
+			<i class="uk-icon-question-circle" data-uk-tooltip title="<?php echo esc_attr( __( 'U ziet hier de basisrente die u op jaarbasis ontvangt. Bij sommige banken wordt de rente per maand of per kwartaal uitgekeerd', 'bankshopper' ) ); ?>"></i>
+		</div>
+		<div class="uk-width-medium-2-10">
+			<?php _e( 'Getrouwheidspremie', 'bankshopper' ); ?>
+			<i class="uk-icon-question-circle" data-uk-tooltip title="<?php echo esc_attr( __( 'Zoals de naam aangeeft, beloont deze premie enkel het geld dat strikt 12 opeenvolgende maanden op uw spaarrekening blijft. Kortom, uw trouw wordt hiermee beloond', 'bankshopper' ) ); ?>"></i>
+		</div>
+		<div class="uk-width-medium-1-10">
+			<?php _e( 'Totaal', 'bankshopper' ); ?>
+			<i class="uk-icon-question-circle" data-uk-tooltip title="<?php echo esc_attr( __( 'U ziet hier de basisrente opgeteld met de getrouwheidspremie. Dit is het totale rentepercentage dat u op jaarbasis ontvangt.', 'bankshopper' ) ); ?>"></i>
+		</div>
+		<div class="uk-width-medium-2-10"></div>
+	</div>
+</div>
+
+<?php $uitgelicht = true; ?>
+<?php include( '_rekening-tabel.php' ); ?>

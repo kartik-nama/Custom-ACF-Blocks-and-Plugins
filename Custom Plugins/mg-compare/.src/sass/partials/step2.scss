@@ -1,0 +1,77 @@
+.step2 {
+  .mortgage_prev_button {
+    margin-bottom: 50px;
+  }
+  
+  .mortgage-situation-selector {
+    display: flex;
+
+    .mortgage-situation-selection {
+      justify-content: center;
+      display: flex;
+      margin-right: 15px;
+      flex: 1;
+      height: 110px;
+      border: 1px solid #cdcdcd;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+      position: relative;
+      
+      img {
+        height: 34px;
+        width: auto;
+        margin-top: 24px;
+      }
+      
+      p {
+        font-size: 14px;
+        color: #2f2f2f;
+        text-align: center;
+        margin-bottom: 25px;
+      }
+
+      .mortgage-situation-selection--regular-img { display: inline; }
+      .mortgage-situation-selection--active-img { display: none; }
+
+      &.mortgage-situation-selection--active {
+        border-color: $primary;
+        background-color: #f5f5f5;
+
+        .mortgage-situation-selection--regular-img { display: none; }
+        .mortgage-situation-selection--active-img { display: inline; }
+        
+        .mortgage-situation-selection-radio-inner {
+          display: block;
+        }
+
+        p {
+          color: $primary;
+        }
+      }
+    }
+    
+    .mortgage-situation-selection-radio {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      top: 10px;
+      left: 10px;
+      border-radius: 10px;
+      border: 1px solid #cdcdcd;
+      background-color: #fff;
+      
+      .mortgage-situation-selection-radio-inner {
+        position: absolute;
+        width: 11px;
+        height: 11px;
+        background-color: #003481;
+        border-radius: 50%;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        display: none;
+      }
+    }
+  }
+}

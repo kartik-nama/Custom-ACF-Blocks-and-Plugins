@@ -1,0 +1,32 @@
+.bs__continue_btn {
+  color: #0c2357;
+
+  position: relative;
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 700;
+  padding: 22px 20px;
+  border-radius: 16px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: color .4s, background-color .4s;
+
+  text-decoration: none; 
+
+  height: auto;
+  width: auto;
+  background-color: #F2CC39;
+
+  &.bs_button--not-available {
+    font-size: 14px;
+    color: #999999;
+    background-color: #CFCFCF;
+
+  }
+
+  &:hover {
+    color: #000;
+    background-color: #f4d457;
+    border-color: #f3d14d;
+  }
+}
